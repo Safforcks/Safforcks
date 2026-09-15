@@ -4,7 +4,7 @@
 
 - Estudante de Engenharia de Software
 - Interesse em Desenvolvimento de Software, Dados e novas tecnologias
-- Desenvolvimento de projetos práticos com Python, SQL, JavaScript, React e Java
+- Desenvolvimento de projetos práticos com Python, SQL, JavaScript, React, Java e Angular
 
 ## 🛠️ Tecnologias e ferramentas
 
@@ -23,6 +23,7 @@
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
 **Bancos de dados**   
 
