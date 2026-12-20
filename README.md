@@ -1,68 +1,66 @@
-<img width="100%" src="https://github.com/user-attachments/assets/cc748a17-3ad1-411d-8ccb-a4e4c0b4219b" />
+<img width="100%" alt="" src="https://github.com/user-attachments/assets/cc748a17-3ad1-411d-8ccb-a4e4c0b4219b" />
 
-# Olá, sou o Rainer Sacks!
-
-Estudo Engenharia de Software no Instituto Infnet e meu foco é o **desenvolvimento back-end com Java e Spring Boot**. Gosto de entender como os dados circulam entre a interface, as APIs e o banco de dados.
-
-No primeiro período, vi minha mãe gastar quase uma hora preenchendo os recibos dos moradores da nossa vila. Foi daí que surgiu meu [gerador digital de recibos](https://github.com/Safforcks/programa-de-recibos), um dos meus primeiros projetos.
-
-## 🚀 Projetos em destaque
-
-- **[Web Agenda](https://github.com/Safforcks/web-agenda)** — Desenvolvi uma agenda para organizar tarefas e acompanhar indicadores por período. Integrei a interface a duas APIs, uma para [autenticação](https://github.com/Safforcks/api-autenticacao) e outra para [gerenciamento de tarefas](https://github.com/Safforcks/api-tarefas).
-- **[Web Clientes](https://github.com/Safforcks/web-clientes)** — Conectei formulários reativos do Angular à [API de clientes](https://github.com/Safforcks/api-clientes) para cadastrar, consultar, editar e excluir registros.
-
-## 🎯 O que estou estudando
-
-Na [API de pedidos](https://github.com/Safforcks/api-pedidos), estou explorando o armazenamento de pedidos no MongoDB, a troca de mensagens com RabbitMQ, o envio de e-mails via SMTP e a integração com a OpenAI usando Spring AI.
-
-Meu próximo passo é estudar **DevSecOps**. Quero aprender a detectar credenciais expostas, verificar dependências e automatizar essas checagens com GitHub Actions.
+<div align="center">
+  <h1>👋 Olá, sou o Rainer Sacks!</h1>
+  <p><strong>Desenvolvimento Full Stack</strong> · Engenharia de Software no Instituto Infnet</p>
+  <p>Desenvolvo interfaces com <strong>JavaScript, Angular e React</strong> e APIs REST com <strong>Java e Spring Boot</strong>.</p>
+  <a href="https://www.linkedin.com/in/rainer-sacks-726825349/"><img alt="LinkedIn de Rainer Sacks" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+</div>
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Back-end**
+### 🎨 Front-end e mobile
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)
+![Angular](https://img.shields.io/badge/Angular-dd0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
 
-**Front-end e mobile**
+### ⚙️ Back-end e APIs
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Java](https://img.shields.io/badge/Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-56882b?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-396b27?style=for-the-badge&logo=springsecurity&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-ff6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85ea2d?style=for-the-badge&logo=swagger&logoColor=black)
 
-**Bancos de dados**
+### 🗄️ Bancos de dados
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-138449?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405e?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-ba2025?style=for-the-badge)
 
-**Ferramentas**
+### 🧰 Ferramentas de desenvolvimento
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1769bf?style=for-the-badge&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-c71a36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-ff6c37?style=for-the-badge&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-111111?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007acc?style=for-the-badge)
 
-**Sistemas operacionais**
+### 🐧 Sistemas operacionais
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-fcc624?style=for-the-badge&logo=linux&logoColor=black)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1378a9?style=for-the-badge&logo=archlinux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-e95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
-**Análise de dados**
+### 📈 Análise de dados
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoft-excel&logoColor=white&style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-f37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ## 📊 Estatísticas do GitHub
+
 <div align="center">
-  <img height="195" src="https://github-stats-extended.vercel.app/api?username=Safforcks&show_icons=true&theme=dark"> &nbsp;
-  <img height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Safforcks&layout=compact&theme=dark"> 
-</div>
-
-## 📫 Contato
-
-<div align="center"> 
-  <a href="https://www.linkedin.com/in/rainer-sacks-726825349/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+  <img width="55%" alt="Estatísticas de contribuições no GitHub" src="https://github-stats-extended.vercel.app/api?username=Safforcks&show_icons=true&theme=dark&hide_border=true">
+  <img width="42%" alt="Linguagens mais usadas nos repositórios" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Safforcks&layout=compact&theme=dark&hide_border=true">
 </div>
