@@ -51,12 +51,13 @@
 ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1378a9?style=for-the-badge&logo=archlinux&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-e95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 
-### 📈 Análise de dados
+### 🔐 DevSecOps
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-f37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-181717?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Semgrep](https://img.shields.io/badge/Semgrep-16796F?style=for-the-badge)
+![Gitleaks](https://img.shields.io/badge/Gitleaks-903449?style=for-the-badge)
+![Trivy](https://img.shields.io/badge/Trivy-175DDC?style=for-the-badge&logo=trivy&logoColor=white)
 
 ## 📊 Estatísticas do GitHub
 
